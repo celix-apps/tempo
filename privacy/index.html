@@ -15,7 +15,7 @@
 </nav>
 <main>
   <h1>Tempo Privacy Policy</h1>
-  <p class="meta"><strong>Last updated:</strong> November 25, 2026<br>
+  <p class="meta"><strong>Last updated:</strong> December 11, 2026<br>
     <strong>Developer:</strong> Resul Çelik (Celix Apps)<br>
     <strong>Contact:</strong> <a href="mailto:support.tempo@icloud.com">support.tempo@icloud.com</a></p>
 
@@ -63,6 +63,7 @@
     <thead><tr><th scope="col">Data</th><th scope="col">On your device</th><th scope="col">Synced with your iCloud</th></tr></thead>
     <tbody>
       <tr><td>Habits, schedules, check-ins, amounts and durations, notes, effort ratings, skipped and moved days, injury or illness periods</td><td>Yes</td><td>If iCloud is on</td></tr>
+      <tr><td>Daily amounts read from Apple Health for habits you link to Health, such as the day's step count</td><td>Yes</td><td>Never</td></tr>
       <tr><td>Goals, except weight and body measurement goals; badges and the records used for insights</td><td>Yes</td><td>If iCloud is on</td></tr>
       <tr><td>App settings, such as your sports, main goal, day start, notification times and appearance; the dates your Pro access started and ended</td><td>Yes</td><td>If iCloud is on</td></tr>
       <tr><td>Weight log, body measurements, weight and measurement goals</td><td>Yes</td><td>Never</td></tr>
@@ -78,11 +79,11 @@
   <p>This is your choice. Tempo works fully without iCloud:</p>
   <ul>
     <li>To turn it off, open the Settings app on your device, tap your name, then iCloud, and turn off Tempo in the list of apps using iCloud.</li>
-    <li>Before you turn iCloud off or sign out of it, we recommend saving a backup in Tempo: Settings &rsaquo; Data and privacy &rsaquo; Export as JSON. iOS may remove synced data from the device when the account changes.</li>
+    <li>Before you turn iCloud off or sign out of it, we recommend saving a backup in Tempo: Settings &rsaquo; Data and privacy &rsaquo; Back up. iOS may remove synced data from the device when the account changes.</li>
     <li>Turning sync off does not delete the copy already in your iCloud. To delete it, use Delete all data in Tempo while iCloud is on, or remove Tempo's data under iCloud storage in the Settings app.</li>
   </ul>
   <p>Data that you type yourself, such as notes, amounts and injury periods, syncs as you wrote it. If you don't want something in iCloud, don't enter it in those fields, or turn iCloud off for Tempo.</p>
-  <p>Separately from sync, your device's own backup (iCloud Backup or a computer) may include Tempo's habit data if you have backups on. Tempo's weight log, body measurements and progress photos are left out of device backups.</p>
+  <p>Separately from sync, your device's own backup (iCloud Backup or a computer) may include Tempo's habit data if you have backups on. Tempo's weight log, body measurements, progress photos and the daily amounts read from Apple Health are left out of device backups.</p>
 
   <h2 id="s4">4. Apple Health</h2>
   <p>Connecting Apple Health is optional and needs your permission. You choose each type of data in Apple's permission screen. Everything in Tempo also works by hand, without Health.</p>
@@ -97,7 +98,7 @@
   </table>
   </div>
   <ul>
-    <li>Health readings are processed on your device. Tempo does not keep a copy of your Health records.</li>
+    <li>Health readings are processed on your device. For each habit you link to Health, Tempo keeps the day's amount, such as the day's step count, on your device so that your progress, widgets and goals can show it. It never goes to iCloud or to us, and it is left out of device backups. It is included in a backup file only when you create one yourself (section 12). Tempo keeps no other copy of your Health records.</li>
     <li>When a reading reaches your target, Tempo saves the result: that the habit was completed, with your target amount, and that it came from Health. This check-in is kept like any other check-in, so it syncs with your own iCloud account if you use iCloud with Tempo.</li>
     <li>If you add progress by hand to a habit linked to Health, Tempo starts from the amount shown on the card, which can include what was read from Health that day, and saves the total you confirm as your own entry. For example, 6,200 steps shown plus 1,000 added by you is saved as 7,200. If you use iCloud with Tempo, this entry is also kept in your own iCloud account.</li>
     <li>If you set up a weight goal, Tempo may suggest a starting value from your recent weights. The value you save stays on your device.</li>
@@ -112,8 +113,8 @@
   <p>Your weight log, body measurements, weight and measurement goals and progress photos are stored only on your device. Tempo does not sync them with iCloud, and leaves them out of device backups.</p>
   <ul>
     <li>Photos are encrypted with a key that is stored only in your device's keychain. They are shown only after Face ID, Touch ID or your passcode. Location and other details stored inside the picture are removed, and photos taken in Tempo are not added to your photo library.</li>
-    <li>To move this data to another device, you can create a file protected with your own password (Settings &rsaquo; Data and privacy &rsaquo; Export body data). We cannot open this file or recover the password. If you save it to iCloud Drive or another service, that is your choice and that service's terms apply.</li>
-    <li>If the device is lost or erased and you have no such file, this data cannot be recovered.</li>
+    <li>To move this data to another device, create a backup in Tempo (Settings &rsaquo; Data and privacy &rsaquo; Back up) and open it with Restore from backup on the new device. The backup includes your weight log, body measurements and goals, and progress photos only if you choose. You can protect the file with your own password: we cannot open a protected file or recover the password. A backup without a password is not encrypted, so anyone who has the file can read it, including any photos in it. If you save it to iCloud Drive or another service, that is your choice and that service's terms apply.</li>
+    <li>If the device is lost or erased and you have no such backup, this data cannot be recovered.</li>
   </ul>
 
   <h2 id="s6">6. Permissions</h2>
@@ -148,13 +149,13 @@
   <p>This page is hosted on GitHub Pages. It has no cookies, analytics or external fonts of ours; GitHub may log technical data such as your IP address under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
 
   <h2 id="s11">11. Security</h2>
-  <p>Data on your device is protected by iOS data protection when you use a passcode. Data in your iCloud account is encrypted by Apple in transit and on its servers. Progress photos and the password-protected body data file are encrypted by Tempo. You can also lock the app. No method of storage is perfectly secure, so please keep a passcode on your device.</p>
-  <p>CSV and JSON exports are not encrypted. Keep them somewhere safe.</p>
+  <p>Data on your device is protected by iOS data protection when you use a passcode. Data in your iCloud account is encrypted by Apple in transit and on its servers. Progress photos and password-protected backups are encrypted by Tempo. You can also lock the app. No method of storage is perfectly secure, so please keep a passcode on your device.</p>
+  <p>Backups without a password and CSV exports are not encrypted. Keep them somewhere safe.</p>
 
   <h2 id="s12">12. Exporting, deleting and keeping data</h2>
   <p>Your data stays until you delete it. In Tempo, open Settings &rsaquo; Data and privacy:</p>
   <ul>
-    <li><strong>Export as JSON:</strong> a full backup of your habits, goals and settings, which Restore from backup can open. <strong>Export as CSV</strong> is available with Pro. <strong>Export body data</strong> covers weight, measurements and photos.</li>
+    <li><strong>Back up:</strong> one file with all your data: habits, goals, settings, weight, body measurements, the daily amounts read from Apple Health and, if you choose, progress photos. You can protect it with a password. <strong>Restore from backup</strong> opens it on this or another device. <strong>Export as CSV</strong> (Pro) saves the same data as tables that can't be restored; photos go to a separate file if you choose.</li>
     <li><strong>Delete selected data:</strong> deletes only the types and dates you choose.</li>
     <li><strong>Delete all data:</strong> deletes everything in Tempo on this device and, when iCloud is on, in your iCloud account. This can't be undone. If iCloud is off, only the device is cleared and the copy in iCloud stays until you delete again with iCloud on.</li>
   </ul>
