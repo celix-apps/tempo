@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempo: Habit &amp; Workout Tracker</title>
+  <meta name="description" content="Your workouts, sleep, water and protein in one list. For iPhone, iPad and Apple Watch.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFDFA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Tempo: Habit &amp; Workout Tracker">
+  <meta property="og:description" content="Your workouts, sleep, water and protein in one list.">
+  <meta property="og:image" content="https://celix-apps.github.io/tempo/img/icon-512.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="32" height="32">Tempo</a>
+    <nav class="main" id="nav" aria-label="Tempo">
+      <a href="#features" data-t="features">Features</a>
+      <a href="#widgets" data-t="widgets">Widgets</a>
+      <a href="#privacy" data-t="privacy">Privacy</a>
+      <a href="support/" data-t="support">Support</a>
+    </nav>
+    <div class="spacer"></div>
+    <label class="lang"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span id="langCode">EN</span><select id="lang" aria-label="Language"></select></label>
+    <span data-store="btn sm"></span>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="wrap drawer" id="drawer" aria-label="Menu"></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><img src="img/icon-192.png" alt="" width="22" height="22"><span data-t="name">Tempo: Habit &amp; Workout Tracker</span></div>
+      <h1 data-t="title">Your discipline, day by day</h1>
+      <p class="lead" data-t="intro">Tempo is a habit tracker made for people who train.</p>
+      <div class="cta"><span data-store="btn"></span></div>
+      <ul class="chips" id="chips"></ul>
+      <p class="devices" data-t="devices"></p>
+    </div>
+    <div class="stage" id="stage">
+      <button class="shot s2" data-shot="progress"></button>
+      <button class="shot s3" data-shot="skill"></button>
+      <button class="shot s1" data-shot="today"></button>
+    </div>
+  </div>
+</section>
+
+<section class="block soft" id="features">
+  <div class="wrap">
+    <div class="head reveal"><div class="kicker" data-t="features"></div><h2 data-t="featuresTitle"></h2></div>
+    <div class="fx-track" id="fxTrack">
+      <div class="fx reveal">
+        <div class="fx-list" id="fxList" role="tablist"></div>
+        <div>
+          <div class="fx-view"><button class="shot" id="fxShot"></button></div>
+          <div class="fx-text" id="fxText"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block widgets" id="widgets">
+  <div class="wrap">
+    <div class="head reveal"><div class="kicker" data-t="widgets"></div><h2 data-t="widgetsTitle"></h2><p class="sub" data-t="widgetsSub"></p></div>
+    <div class="bento reveal">
+      <img data-w="checkin" alt="" width="1014" height="474" loading="lazy">
+      <img data-w="goal" alt="" width="1014" height="474" loading="lazy">
+      <img data-w="discipline" alt="" width="1014" height="474" loading="lazy">
+      <div class="pair">
+        <img data-w="grid" alt="" width="478" height="474" loading="lazy">
+        <img data-w="ring" alt="" width="316" height="312" loading="lazy">
+      </div>
+    </div>
+    <div class="head center reveal"><div class="kicker" data-t="lock"></div><h2 data-t="lockTitle"></h2></div>
+    <div class="lockrow reveal">
+      <div class="tile"><div class="pic"><img data-w="timer" alt="" width="1014" height="444" loading="lazy"></div><div class="txt"><h3><span id="liveT"></span><span class="badge">PRO</span></h3><p id="liveD"></p></div></div>
+      <div class="tile"><div class="pic"><img data-w="watch" alt="" width="628" height="744" loading="lazy"></div><div class="txt"><h3><span id="watchT"></span><span class="badge">PRO</span></h3><p id="watchD"></p></div></div>
+    </div>
+    <div class="notes reveal">
+      <div class="note"><div class="icon"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9"/><path d="m8.5 12 2.5 2.5 5-5"/></svg></div><div><h3 id="ringT"></h3><p id="ringD"></p></div></div>
+      <div class="note"><div class="icon"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 .8-3.4 2-4.5.3 1.4 1 2.2 1.9 2.5C10 9 10.5 5.5 12 3z"/></svg></div><div><h3><span id="streakT"></span><span class="badge">PRO</span></h3><p id="streakD"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block soft" id="privacy">
+  <div class="wrap">
+    <div class="head reveal"><div class="kicker" data-t="privacy"></div><h2 data-t="privacyTitle"></h2></div>
+    <div class="privacy reveal" id="privacyGrid"></div>
+    <div class="pro reveal"><div class="icon"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div><div><h3>Tempo Pro</h3><ul class="ticks" id="proList"></ul></div></div>
+    <div class="free reveal"><div class="icon"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H8a2.5 2.5 0 1 1 2.5-2.5C11.5 5 12 7 12 7zM12 7h4a2.5 2.5 0 1 0-2.5-2.5C12.5 5 12 7 12 7z"/></svg></div><div><h3 data-t="freeTitle"></h3><p data-t="free"></p></div></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="box reveal">
+      <div class="id"><img src="img/icon-192.png" alt="" width="64" height="64"><div><h2 data-t="name"></h2><p data-t="subtitle"></p></div></div>
+      <div class="cta"><span data-store="btn"></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Resul Çelik (Celix Apps)</span>
+    <a href="privacy/" data-t="policy">Privacy Policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-t="terms">Terms of Use</a>
+    <a href="support/" data-t="support">Support</a>
+    <p data-t="medical"></p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Tempo">
+  <div class="shot" id="lbShot"></div>
+  <button class="x" id="lbX" aria-label="Close"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lp" id="lbP" aria-label="Previous"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button class="ln" id="lbN" aria-label="Next"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  <div class="count" id="lbC"></div>
+</div>
+
+<script src="texts.js"></script>
+<script>
+// Uygulama App Store'da yayınlanınca true yapılır ("Yakında" yazısı indirme düğmesine döner) ve üstteki noindex satırı silinir.
+const LIVE = false;
+const STORE = 'https://apps.apple.com/app/id6839292775';
+const $ = id => document.getElementById(id);
+const root = document.documentElement;
+root.classList.add('js');
+
+// Özellik sırası texts.js'teki featureList ile aynı: hafta, sonuçlar, beceri, bırakma, hedef, widget.
+const FX = ['today', 'progress', 'skill', 'avoid', 'goal', 'widgets'];
+const GALLERY = ['today', 'progress', 'report', 'skill', 'avoid', 'goal', 'widgets'];
+const ICONS = [
+  '<path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m8.5 16 2.5 2.5 4.5-4.5"/>',
+  '<path d="M4 20V11M10 20V4M16 20v-7M22 20H2"/>',
+  '<path d="M3 21h5v-5h5v-5h5V6h3"/><path d="m18 3 3 3-3 3"/>',
+  '<circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/>',
+  '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'
+];
+const PRIVACY_ICONS = [
+  '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  '<path d="M7 18a5 5 0 0 1-.7-10A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9.5z"/>',
+  '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'
+];
+const CHECK = '<path d="M5 12.5l4.5 4.5L19 7.5"/>';
+// Büyük harf dilin kuralıyla; Türkçede yabancı "widget" sözcüğü İ almaz.
+const caps = t => t.replace(/widget/gi, 'WIDGET').toLocaleUpperCase(root.lang);
+const svg = path => '<svg class="line" viewBox="0 0 24 24" aria-hidden="true">' + path + '</svg>';
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const ticks = (list, tag) => list.map(line => '<' + tag + ' class="tick">' + svg(CHECK) + esc(line) + '</' + tag + '>').join('');
+// Japonca başlık kelime ortasından bölünmez: ek öncekine bağlı kalır, satır yalnız yeni sözcük öbeğinden önce (görünmez
+// bölme noktası) bölünür. Safari'nin tarayıcı kuralı olmadığı için metinde yapılır; öbür dillerde metin aynen kalır.
+const phrases = s => root.lang !== 'ja' || !window.Intl || !Intl.Segmenter ? s
+  : [...new Intl.Segmenter('ja', { granularity: 'word' }).segment(s)].reduce((out, { segment }) =>
+    out + (out && /^[\p{sc=Han}\p{sc=Katakana}\p{L}\p{N}「（]/u.test(segment) && !/^\p{sc=Hiragana}/u.test(segment) && !/[\p{N}「（]$/u.test(out) ? '\u200B' : '') + segment, '');
+const SHORT = { 'pt-BR': 'PT', 'zh-Hans': '简中', 'zh-Hant': '繁中' };
+let texts, fx = 0;
+
+function pick() {
+  const asked = new URLSearchParams(location.search).get('lang');
+  let saved = null;
+  try { saved = localStorage.getItem('tempo-lang'); } catch (e) {}
+  for (const code of [asked, saved, ...(navigator.languages || [navigator.language || 'en'])]) {
+    if (!code) continue;
+    const low = code.toLowerCase();
+    if (low.startsWith('zh')) return /hant|tw|hk|mo/.test(low) ? 'zh-Hant' : 'zh-Hans';
+    if (low.startsWith('pt')) return 'pt-BR';
+    const base = low.split('-')[0] === 'no' ? 'nb' : low.split('-')[0];
+    if (TEXTS[base]) return base;
+  }
+  return 'en';
+}
+// Uygulama görüntüleri sayfanın dilinde.
+const folder = () => 'img/' + root.lang + '/';
+// Haftalık raporun afişi sonuçlar maddesinin rapor satırını taşır.
+const caption = shot => shot === 'report' ? texts.featureList[1][1][3] : texts.featureList[FX.indexOf(shot)][0];
+function poster(box, shot) {
+  box.classList.remove(...GALLERY.map(s => 'p-' + s));
+  box.classList.add('p-' + shot);
+  const long = shot === 'report', title = long ? caption(shot) : caps(caption(shot));
+  box.innerHTML = '<span class="poster"><span class="cap' + (long ? ' long' : '') + '">' + esc(phrases(title))
+    + '</span><span class="phone"><img src="' + folder() + shot + '.webp" alt="" width="645" height="1398"></span></span>';
+}
+const say = (id, pair) => { $(id + 'T').textContent = phrases(pair[0]); $(id + 'D').textContent = pair[1]; };
+
+function render(lang) {
+  texts = TEXTS[lang];
+  root.lang = lang;
+  document.title = texts.name;
+  document.querySelectorAll('[data-t]').forEach(e => { const text = texts[e.dataset.t]; e.textContent = e.className === 'kicker' ? caps(text) : /^H\d$/.test(e.tagName) ? phrases(text) : text; });
+  document.querySelectorAll('[data-store]').forEach(e => {
+    const box = document.createElement(LIVE ? 'a' : 'span');
+    box.className = e.dataset.store;
+    box.dataset.store = e.dataset.store;
+    if (LIVE) box.href = STORE;
+    box.textContent = LIVE ? texts.download : texts.soon;
+    e.replaceWith(box);
+  });
+  $('drawer').innerHTML = $('nav').innerHTML;
+  $('chips').innerHTML = texts.chips.map(t => '<li>' + svg(CHECK) + esc(t) + '</li>').join('');
+  document.querySelectorAll('#stage .shot').forEach(b => poster(b, b.dataset.shot));
+  $('fxList').innerHTML = texts.featureList.map(([title, lines], i) =>
+    '<button class="fx-item" role="tab" data-i="' + i + '"><span class="icon">' + svg(ICONS[i]) + '</span><span><b>' + esc(phrases(caps(title)))
+    + '</b><span class="fx-more"><span class="ticks">' + ticks(lines, 'span') + '</span></span></span></button>').join('');
+  selectFx(fx);
+  document.querySelectorAll('[data-w]').forEach(e => { e.src = folder() + 'w/' + e.dataset.w + '.webp'; });
+  ['live', 'watch', 'ring', 'streak'].forEach(k => say(k, texts[k]));
+  $('privacyGrid').innerHTML = texts.privacyList.map((t, i) => '<div class="pitem"><div class="icon">' + svg(PRIVACY_ICONS[i]) + '</div><div><p>' + esc(t) + '</p></div></div>').join('');
+  $('proList').innerHTML = ticks(texts.pro, 'li');
+  // Ekran okuyucu görsel düğmelerinin ne açtığını duyar.
+  document.querySelectorAll('button.shot').forEach(b => b.setAttribute('aria-label', caption(b.dataset.shot)));
+  $('lang').value = lang;
+  $('langCode').textContent = SHORT[lang] || lang.toUpperCase();
+}
+function selectFx(i, user) {
+  fx = i;
+  const list = $('fxList'), item = list.children[i], shot = $('fxShot');
+  [...list.children].forEach((b, j) => b.setAttribute('aria-selected', String(j === i)));
+  shot.dataset.shot = FX[i];
+  poster(shot, FX[i]);
+  shot.setAttribute('aria-label', caption(FX[i]));
+  $('fxText').innerHTML = '<ul class="ticks">' + ticks(texts.featureList[i][1], 'li') + '</ul>';
+  if (user && matchMedia('(max-width: 959px)').matches) list.scrollTo({ left: item.offsetLeft - list.clientWidth / 2 + item.offsetWidth / 2, behavior: 'smooth' });
+}
+
+// Kaydırmalı özellik gezgini: geniş, dik olmayan ve yeterince yüksek ekranda; hareket azaltma açıksa tıklamalı kalır.
+const BAR = 65;
+const wide = matchMedia('(min-width: 960px) and (min-aspect-ratio: 4/5) and (prefers-reduced-motion: no-preference)');
+const scrolling = () => root.classList.contains('fx-scroll');
+function fxTick() {
+  if (!scrolling()) return;
+  const r = $('fxTrack').getBoundingClientRect(), way = r.height - (innerHeight - BAR);
+  const p = way > 0 ? Math.min(1, Math.max(0, (BAR - r.top) / way)) : 0, i = Math.min(FX.length - 1, Math.floor(p * FX.length));
+  root.style.setProperty('--fxp', Math.min(1, p * FX.length - i).toFixed(3));
+  if (i !== fx) selectFx(i);
+}
+function fxMode() {
+  root.classList.toggle('fx-scroll', wide.matches);
+  if (scrolling()) {
+    // En uzun açık maddeyle liste ekrana sığmıyorsa tıklamalı gezgine döner.
+    const list = $('fxList'), bodies = [...list.querySelectorAll('.ticks')].map(e => e.scrollHeight);
+    const closed = [...list.children].reduce((sum, b) => sum + b.querySelector('b').offsetHeight + 29 + 6, 0);
+    if (closed + Math.max(...bodies) + 40 > innerHeight - BAR) root.classList.remove('fx-scroll');
+  }
+  fxTick();
+}
+$('fxList').addEventListener('click', e => {
+  const b = e.target.closest('.fx-item');
+  if (!b) return;
+  const i = +b.dataset.i;
+  if (!scrolling()) return selectFx(i, true);
+  const r = $('fxTrack').getBoundingClientRect(), way = r.height - (innerHeight - BAR);
+  scrollTo({ top: scrollY + r.top - BAR + way * (i + .5) / FX.length, behavior: 'smooth' });
+});
+let waiting = false;
+addEventListener('scroll', () => {
+  if (waiting) return;
+  waiting = true;
+  requestAnimationFrame(() => { waiting = false; fxTick(); });
+}, { passive: true });
+addEventListener('resize', fxMode);
+
+// menü (dar ekran)
+const menu = open => { $('top').classList.toggle('open', open); $('menu').setAttribute('aria-expanded', String(open)); };
+$('menu').onclick = () => menu(!$('top').classList.contains('open'));
+$('drawer').onclick = e => { if (e.target.closest('a')) menu(false); };
+
+// büyütme penceresi
+const lb = $('lb');
+let at = 0, back = null, startX = null;
+function show(i) {
+  at = (i + GALLERY.length) % GALLERY.length;
+  poster($('lbShot'), GALLERY[at]);
+  $('lbC').textContent = (at + 1) + ' / ' + GALLERY.length;
+}
+function closeLb() { lb.hidden = true; document.body.style.overflow = ''; if (back) back.focus(); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('button.shot');
+  if (!b) return;
+  back = b;
+  show(GALLERY.indexOf(b.dataset.shot));
+  lb.hidden = false;
+  document.body.style.overflow = 'hidden';
+  $('lbX').focus();
+});
+$('lbX').onclick = closeLb;
+$('lbP').onclick = () => show(at - 1);
+$('lbN').onclick = () => show(at + 1);
+lb.onclick = e => { if (e.target === lb) closeLb(); };
+addEventListener('keydown', e => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') closeLb();
+  else if (e.key === 'ArrowRight') show(at + 1);
+  else if (e.key === 'ArrowLeft') show(at - 1);
+  else if (e.key === 'Tab') {
+    // Odak pencerenin içinde kalır.
+    const stops = [$('lbX'), $('lbP'), $('lbN')];
+    e.preventDefault();
+    stops[(stops.indexOf(document.activeElement) + (e.shiftKey ? 2 : 1)) % 3].focus();
+  }
+});
+lb.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+lb.addEventListener('touchend', e => {
+  const move = startX === null ? 0 : e.changedTouches[0].clientX - startX;
+  startX = null;
+  if (Math.abs(move) > 50) show(at + (move < 0 ? 1 : -1));
+});
+
+$('lang').innerHTML = Object.keys(TEXTS).map(code => '<option value="' + code + '">' + TEXTS[code].label + '</option>').join('');
+$('lang').onchange = e => {
+  try { localStorage.setItem('tempo-lang', e.target.value); } catch (x) {}
+  render(e.target.value);
+  fxMode();
+};
+render(pick());
+fxMode();
+if (wide.addEventListener) wide.addEventListener('change', fxMode);
+
+// kaydırınca belirme
+const reveals = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(e => seen.observe(e));
+} else reveals.forEach(e => e.classList.add('in'));
+// #privacy gibi bir adresle gelindiyse içerik dolduktan sonra oraya gider
+const target = /^#[\w-]+$/.test(location.hash) && document.querySelector(location.hash);
+if (target) { reveals.forEach(e => e.classList.add('in')); const go = () => target.scrollIntoView({ behavior: 'instant' }); go(); addEventListener('load', go, { once: true }); }
+</script>
+</body>
+</html>
