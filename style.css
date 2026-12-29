@@ -42,12 +42,21 @@ summary { cursor: pointer; font-weight: 600; padding: 14px 0; }
 details > :last-child { margin-bottom: 16px; }
 .btn { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; padding: 11px 20px; border-radius: 999px; }
 .lang { font: inherit; color: var(--link); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+/* platform seçimi: seçilmeyen platformun metni görünmez */
+.switch { display: inline-flex; gap: 3px; padding: 3px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.switch button { font: inherit; font-size: .88rem; font-weight: 600; border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.switch button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+body.android .ios, body:not(.android) .and { display: none !important; }
 .foot { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
 [hidden] { display: none !important; }
 @media (max-width: 600px) {
   main { padding: 28px 20px; border-radius: 14px; }
   h1 { font-size: 1.6rem; }
   .brand { flex-basis: 100%; }
+  /* destek: ilk satır logo ve dil, ikinci satır bağlantı ve platform */
+  .nav:has(.switch) .brand { flex-basis: auto; }
+  .nav:has(.switch)::before { content: ""; flex-basis: 100%; order: 1; }
+  .nav:has(.switch) > a:not(.brand), .switch { order: 2; }
   table { min-width: 0; font-size: .82rem; }
   th, td { padding: 8px; overflow-wrap: break-word; }
 }

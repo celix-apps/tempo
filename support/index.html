@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tempo Support</title>
-  <meta name="description" content="Help for Tempo, the habit tracker for athletes.">
+  <meta name="description" content="Help for Tempo, the habit tracker for athletes, on iPhone and Android.">
   <link rel="icon" href="../img/icon-192.png">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -12,6 +12,7 @@
 <nav class="nav" aria-label="Tempo">
   <a class="brand" href="../"><img src="../img/icon-192.png" alt="" width="32" height="32">Tempo</a>
   <a href="../privacy/">Privacy Policy</a>
+  <div class="switch" role="group" aria-label="Platform"><button type="button" data-p="ios">iPhone &amp; iPad</button><button type="button" data-p="android">Android</button></div>
   <button class="lang" type="button" hidden></button>
 </nav>
 <main>
@@ -21,7 +22,7 @@
   <p><a class="btn" href="mailto:support.tempo@icloud.com?subject=Tempo%20support">Email support</a></p>
   <p class="meta">support.tempo@icloud.com</p>
   <h2>Habits and streaks</h2>
-  <details><summary>Why can't I check off an older day?</summary><p>Only today and yesterday can be changed. Check-ins from Apple Health can also arrive later.</p></details>
+  <details><summary>Why can't I check off an older day?</summary><p>Only today and yesterday can be changed. Check-ins from <span class="ios">Apple Health</span><span class="and">Health Connect</span> can also arrive later.</p></details>
   <details><summary>When does my day end?</summary><p>At 03:00, so a late session still counts. You can change it in Settings &rsaquo; Day and week.</p></details>
   <details><summary>What doesn't break a streak?</summary><p>Rest days, skips, freezes and break mode. A broken streak can't be restored.</p></details>
   <details><summary>I can't train today. What can I do?</summary><p>Open the habit on Today. You can skip the day, up to 2 times a week for each habit. If the habit is planned for specific days, you can also move it to a later free day in the same week, up to 2 times a week.</p></details>
@@ -30,27 +31,35 @@
   <details><summary>What are skill paths?</summary><p>Step-by-step calisthenics plans: pull-ups, push-ups, dips, handstand, L-sit and squat to pistol. Log your sets; when you reach the goal in two workouts in a row, Tempo suggests the next step. You decide when to move on. They are free and count as one of your habits.</p></details>
   <details><summary>How do I change the language?</summary><p>Settings &rsaquo; Language. Tempo speaks 24 languages.</p></details>
   <h2>Notifications</h2>
-  <details><summary>I'm not getting reminders.</summary><ul><li>In Tempo, open Settings &rsaquo; Notifications and check that permission is on and the type isn't turned off.</li><li>Check Quiet hours on the same page: reminders in that window arrive later.</li><li>Focus or Silent mode on your device can mute them.</li></ul></details>
-  <h2>Apple Health</h2>
-  <details><summary>My habit isn't checked off from Health.</summary><ul><li>Health links work with Pro.</li><li>In the habit's form, turn on “Auto check-in from Health”.</li><li>In the Health app, open Sharing &rsaquo; Apps &rsaquo; Tempo and allow the data you need.</li><li>In Tempo, open Settings &rsaquo; Health and tap Sync now.</li></ul></details>
-  <details><summary>What does Tempo read and write?</summary><p>It reads workouts (with distance, active calories and heart rate), sleep, steps, water, protein, calories consumed and body weight, if you allow it. It writes only the weight you enter. Details are in the <a href="../privacy/#s4">privacy policy</a>.</p></details>
-  <h2>iCloud and a new device</h2>
-  <details><summary>How does iCloud sync work?</summary><p>If you are signed in to iCloud and it is on for Tempo, habits and check-ins sync between your iPhone and iPad through your own iCloud account. To turn it off, open the Settings app, tap your name, then iCloud, and turn off Tempo. Save a backup first.</p></details>
-  <details><summary>I'm switching to a new iPhone.</summary><ol><li>Habits and check-ins come with iCloud. You can also use Settings &rsaquo; Data and privacy &rsaquo; Back up, and Restore from backup on the new device.</li><li>Weight, measurements and photos don't go to iCloud. On the old device, use Back up (include photos if you want them); on the new one, use Restore from backup.</li></ol></details>
+  <details class="ios"><summary>I'm not getting reminders.</summary><ul><li>In Tempo, open Settings &rsaquo; Notifications and check that permission is on and the type isn't turned off.</li><li>Check Quiet hours on the same page: reminders in that window arrive later.</li><li>Focus or Silent mode on your device can mute them.</li></ul></details>
+  <details class="and"><summary>Reminders arrive late or not at all.</summary><ul><li>In Tempo, open Settings &rsaquo; Notifications and check that permission is on and the type isn't turned off.</li><li>Check Quiet hours on the same page: reminders in that window arrive later.</li><li>A few minutes' delay is normal on Android.</li><li>If your phone limits apps in the background, allow Tempo to run without battery restrictions in the device's settings.</li></ul></details>
+  <h2><span class="ios">Apple Health</span><span class="and">Health Connect</span></h2>
+  <details class="ios"><summary>My habit isn't checked off from Health.</summary><ul><li>Health links work with Pro.</li><li>In the habit's form, turn on “Auto check-in from Health”.</li><li>In the Health app, open Sharing &rsaquo; Apps &rsaquo; Tempo and allow the data you need.</li><li>In Tempo, open Settings &rsaquo; Health and tap Sync now.</li></ul></details>
+  <details class="and"><summary>My habit isn't checked off from Health Connect.</summary><ul><li>Health Connect links work with Pro.</li><li>In the habit's form, turn on “Auto check-in from Health Connect”.</li><li>Check that your watch or fitness app writes to Health Connect, and that Tempo is allowed to read the data.</li><li>In Tempo, open Settings &rsaquo; Health Connect and tap Sync now. In the background it can take about an hour.</li></ul></details>
+  <details class="and"><summary>My workouts don't show distance, pace or heart rate.</summary><ul><li>Workout details work with Pro and a habit linked to workouts in Health Connect.</li><li>In Health Connect, allow Tempo to read distance, active calories and heart rate.</li><li>In Health Connect, check that your watch or fitness app is in the list of data sources and that it writes these values. A value it doesn't write isn't shown.</li></ul></details>
+  <details><summary>What does Tempo read and write?</summary><p>It reads workouts (with distance, active calories and heart rate), sleep, steps, water, protein, calories consumed and body weight, if you allow it. It writes only the weight you enter. Details are in the <a class="ios" href="../privacy/#s4">privacy policy</a><a class="and" href="../privacy/#a2">privacy policy</a>.</p></details>
+  <h2><span class="ios">iCloud and a new device</span><span class="and">Backup and a new phone</span></h2>
+  <details class="ios"><summary>How does iCloud sync work?</summary><p>If you are signed in to iCloud and it is on for Tempo, habits and check-ins sync between your iPhone and iPad through your own iCloud account. To turn it off, open the Settings app, tap your name, then iCloud, and turn off Tempo. Save a backup first.</p></details>
+  <details class="ios"><summary>I'm switching to a new iPhone.</summary><ol><li>Habits and check-ins come with iCloud. You can also use Settings &rsaquo; Data and privacy &rsaquo; Back up, and Restore from backup on the new device.</li><li>Weight, measurements and photos don't go to iCloud. On the old device, use Back up (include photos if you want them); on the new one, use Restore from backup.</li></ol></details>
+  <details class="and"><summary>I'm switching to a new Android phone.</summary><ol><li>Habits and check-ins come with your Google backup when you set up the new phone.</li><li>Weight, measurements and photos don't. On the old phone, use Settings &rsaquo; Data and privacy &rsaquo; Back up (include photos if you want them); on the new one, use Restore from backup.</li></ol></details>
+  <details><summary>Can I move between iPhone and Android?</summary><p>There is no sync between them. Create a backup in Tempo on one device and open it with Restore from backup on the other.</p></details>
   <details><summary>I forgot my backup password.</summary><p>The file can't be opened without it, and we can't recover it. If you still have the old device, create a new backup.</p></details>
   <h2>Tempo Pro</h2>
   <details><summary>Is there a free trial?</summary><p>Yes. Monthly and yearly plans start with a 14-day free trial, once per person. Lifetime is a one-time payment without a trial.</p></details>
-  <details><summary>I paid but Pro isn't active.</summary><p>Open the Pro page in Tempo and tap Restore purchases. Use the same Apple Account you paid with.</p></details>
-  <details><summary>How do I cancel?</summary><p>In the Settings app, tap your name, then Subscriptions, then Tempo. Cancel at least 24 hours before the period ends. Deleting the app doesn't cancel it.</p></details>
-  <details><summary>How do I get a refund?</summary><p>Apple handles refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+  <details><summary>I paid but Pro isn't active.</summary><p>Open the Pro page in Tempo and tap Restore purchases. Use the same <span class="ios">Apple Account</span><span class="and">Google Account</span> you paid with.</p></details>
+  <details><summary>I bought Pro on one platform. Is it active on the other?</summary><p>No. Pro is bought separately on iPhone and Android: Apple and Google purchases don't carry over to each other.</p></details>
+  <details class="ios"><summary>How do I cancel?</summary><p>In the Settings app, tap your name, then Subscriptions, then Tempo. Cancel at least 24 hours before the period ends. Deleting the app doesn't cancel it.</p></details>
+  <details class="and"><summary>How do I cancel?</summary><p>In Google Play, tap your profile picture, then Payments &amp; subscriptions &rsaquo; Subscriptions &rsaquo; Tempo. Cancel before the period ends. Deleting the app doesn't cancel it.</p></details>
+  <details><summary>How do I get a refund?</summary><p class="ios">Apple handles refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><p class="and">Google handles refunds: <a href="https://support.google.com/googleplay/answer/2479637">Google Play refunds</a>.</p></details>
   <details><summary>What happens when Pro ends?</summary><p>Your data stays. Free has 3 active habits; you choose which ones stay open and the rest become read-only.</p></details>
-  <h2>Widgets and Apple Watch</h2>
-  <details><summary>How do I add a widget?</summary><p>Touch and hold your Home Screen, tap Edit &rsaquo; Add Widget and search for Tempo. The Lock Screen ring and the Habit grid widget are free; other widgets come with Pro.</p></details>
-  <details><summary>Does Tempo work on Apple Watch?</summary><p>Yes, with Pro, on watchOS 11 or later. Open Tempo on your iPhone once so the watch gets today's list. The day ring complication is free.</p></details>
+  <h2><span class="ios">Widgets and Apple Watch</span><span class="and">Widgets</span></h2>
+  <details class="ios"><summary>How do I add a widget?</summary><p>Touch and hold your Home Screen, tap Edit &rsaquo; Add Widget and search for Tempo. The Lock Screen ring and the Habit grid widget are free; other widgets come with Pro.</p></details>
+  <details class="and"><summary>How do I add a widget?</summary><p>Touch and hold your home screen, tap Widgets and search for Tempo. Day ring and Habit grid are free; other widgets come with Pro.</p></details>
+  <details class="ios"><summary>Does Tempo work on Apple Watch?</summary><p>Yes, with Pro, on watchOS 11 or later. Open Tempo on your iPhone once so the watch gets today's list. The day ring complication is free.</p></details>
   <h2>Privacy and your data</h2>
-  <details><summary>Where is my data?</summary><p>On your device and, if you use iCloud with Tempo, in your own iCloud account. We can't see it. Read the <a href="../privacy/">privacy policy</a>.</p></details>
-  <details><summary>How do I delete everything?</summary><p>Settings &rsaquo; Data and privacy &rsaquo; Delete all data. With iCloud on, the copy in iCloud is deleted too. It can't be undone and doesn't affect your subscription or Apple Health.</p></details>
-  <div class="box" style="margin-top:36px"><h2>Still need help?</h2><p>Tell us your device and iOS version, your Tempo version, and what happened. A screenshot helps; please leave out health data and photos you want to keep private.</p><p><a href="mailto:support.tempo@icloud.com?subject=Tempo%20support">support.tempo@icloud.com</a></p></div>
+  <details><summary>Where is my data?</summary><p>On your device and, if <span class="ios">you use iCloud with Tempo, in your own iCloud account</span><span class="and">backup is on, in your own Google backup</span>. We can't see it. Read the <a href="../privacy/">privacy policy</a>.</p></details>
+  <details><summary>How do I delete everything?</summary><p>Settings &rsaquo; Data and privacy &rsaquo; Delete all data. <span class="ios">With iCloud on, the copy in iCloud is deleted too.</span><span class="and">Your Google backup is updated the next time Android backs up.</span> It can't be undone and doesn't affect your subscription or <span class="ios">Apple Health</span><span class="and">Health Connect</span>.</p></details>
+  <div class="box" style="margin-top:36px"><h2>Still need help?</h2><p>Tell us your device and <span class="ios">iOS</span><span class="and">Android</span> version, your Tempo version, and what happened. A screenshot helps; please leave out health data and photos you want to keep private.</p><p><a href="mailto:support.tempo@icloud.com?subject=Tempo%20support">support.tempo@icloud.com</a></p></div>
 </div>
 <div lang="tr" data-l="tr" hidden>
   <h1>Nasıl yardımcı olabiliriz?</h1>
@@ -58,7 +67,7 @@
   <p><a class="btn" href="mailto:support.tempo@icloud.com?subject=Tempo%20support">Desteğe yaz</a></p>
   <p class="meta">support.tempo@icloud.com</p>
   <h2>Alışkanlıklar ve seriler</h2>
-  <details><summary>Eski bir günü neden işaretleyemiyorum?</summary><p>Yalnız bugün ve dün değiştirilebilir. Apple Sağlık'tan gelen işaretler sonradan da eklenebilir.</p></details>
+  <details><summary>Eski bir günü neden işaretleyemiyorum?</summary><p>Yalnız bugün ve dün değiştirilebilir. <span class="ios">Apple Sağlık'tan</span><span class="and">Health Connect'ten</span> gelen işaretler sonradan da eklenebilir.</p></details>
   <details><summary>Günüm ne zaman bitiyor?</summary><p>Saat 03:00'te; geç biten antrenman da o güne sayılır. Ayarlar &rsaquo; Gün ve hafta'dan değiştirebilirsin.</p></details>
   <details><summary>Seriyi ne bozmaz?</summary><p>Dinlenme günü, atlama, dondurma ve ara modu. Kopan seri geri verilmez.</p></details>
   <details><summary>Bugün antrenman yapamıyorum. Ne yapabilirim?</summary><p>Bugün'de alışkanlığı aç. Günü atlayabilirsin; her alışkanlık için haftada en fazla 2 kez. Alışkanlık belirli günlere planlıysa aynı hafta içinde ileri, boş bir güne de alabilirsin; bu da haftada en fazla 2 kez.</p></details>
@@ -67,30 +76,38 @@
   <details><summary>Beceri yolları nedir?</summary><p>Adım adım kalistenik: barfiks, şınav, dips, amuda kalkma, L-sit, squat ve pistol. Setlerini girersin; art arda iki antrenmanda hedefe ulaşınca Tempo sıradaki basamağı önerir. Ne zaman geçeceğine sen karar verirsin. Ücretsizdir ve bir alışkanlık olarak sayılır.</p></details>
   <details><summary>Dili nasıl değiştiririm?</summary><p>Ayarlar &rsaquo; Dil. Tempo 24 dil konuşur.</p></details>
   <h2>Bildirimler</h2>
-  <details><summary>Hatırlatma gelmiyor.</summary><ul><li>Tempo'da Ayarlar &rsaquo; Bildirimler'de iznin açık, bildirim türünün kapalı olmadığına bak.</li><li>Aynı sayfada Sessiz saatler'e bak: o aralıktaki hatırlatmalar sonraya kalır.</li><li>Cihazındaki Odak ya da sessiz mod bildirimi susturabilir.</li></ul></details>
-  <h2>Apple Sağlık</h2>
-  <details><summary>Alışkanlığım Sağlık'tan işaretlenmiyor.</summary><ul><li>Sağlık bağlantıları Pro'da çalışır.</li><li>Alışkanlık formunda “Sağlık'tan otomatik işaretle”yi aç.</li><li>Sağlık uygulamasında Paylaşım &rsaquo; Uygulamalar &rsaquo; Tempo'dan gereken verilere izin ver.</li><li>Tempo'da Ayarlar &rsaquo; Sağlık'ta Şimdi eşitle'ye dokun.</li></ul></details>
-  <details><summary>Tempo neyi okur, neyi yazar?</summary><p>İzin verirsen antrenman (mesafe, aktif kalori ve nabızla), uyku, adım, su, protein, alınan kalori ve kiloyu okur. Yalnız girdiğin kiloyu yazar. Ayrıntılar <a href="../privacy/#s4">gizlilik politikasında</a> (İngilizce).</p></details>
-  <h2>iCloud ve yeni cihaz</h2>
-  <details><summary>iCloud senkronu nasıl çalışır?</summary><p>iCloud'a giriş yaptıysan ve Tempo için açıksa, alışkanlıkların ve işaretlemelerin kendi iCloud hesabın üzerinden iPhone ve iPad arasında eşitlenir. Kapatmak için Ayarlar uygulamasında adına, sonra iCloud'a dokun ve Tempo'yu kapat. Önce yedek al.</p></details>
-  <details><summary>Yeni iPhone'a geçiyorum.</summary><ol><li>Alışkanlıklar ve işaretlemeler iCloud'la gelir. İstersen Ayarlar &rsaquo; Veri ve gizlilik &rsaquo; Yedek al'ı, yeni cihazda da Yedekten geri yükle'yi kullan.</li><li>Kilo, ölçü ve fotoğraflar iCloud'a gitmez. Eski cihazda Yedek al'ı (fotoğrafları da istiyorsan dahil et), yenisinde Yedekten geri yükle'yi kullan.</li></ol></details>
+  <details class="ios"><summary>Hatırlatma gelmiyor.</summary><ul><li>Tempo'da Ayarlar &rsaquo; Bildirimler'de iznin açık, bildirim türünün kapalı olmadığına bak.</li><li>Aynı sayfada Sessiz saatler'e bak: o aralıktaki hatırlatmalar sonraya kalır.</li><li>Cihazındaki Odak ya da sessiz mod bildirimi susturabilir.</li></ul></details>
+  <details class="and"><summary>Hatırlatmalar geç geliyor ya da gelmiyor.</summary><ul><li>Tempo'da Ayarlar &rsaquo; Bildirimler'de iznin açık, bildirim türünün kapalı olmadığına bak.</li><li>Aynı sayfada Sessiz saatler'e bak: o aralıktaki hatırlatmalar sonraya kalır.</li><li>Android'de birkaç dakikalık gecikme normaldir.</li><li>Telefonun arka planda çalışan uygulamaları kısıtlıyorsa cihaz ayarlarından Tempo'nun pil kısıtlamasını kaldır.</li></ul></details>
+  <h2><span class="ios">Apple Sağlık</span><span class="and">Health Connect</span></h2>
+  <details class="ios"><summary>Alışkanlığım Sağlık'tan işaretlenmiyor.</summary><ul><li>Sağlık bağlantıları Pro'da çalışır.</li><li>Alışkanlık formunda “Sağlık'tan otomatik işaretle”yi aç.</li><li>Sağlık uygulamasında Paylaşım &rsaquo; Uygulamalar &rsaquo; Tempo'dan gereken verilere izin ver.</li><li>Tempo'da Ayarlar &rsaquo; Sağlık'ta Şimdi eşitle'ye dokun.</li></ul></details>
+  <details class="and"><summary>Alışkanlığım Health Connect'ten işaretlenmiyor.</summary><ul><li>Health Connect bağlantıları Pro'da çalışır.</li><li>Alışkanlık formunda “Health Connect'ten otomatik işaretle”yi aç.</li><li>Saat ya da spor uygulamanın Health Connect'e yazdığına ve Tempo'nun okuma izni olduğuna bak.</li><li>Tempo'da Ayarlar &rsaquo; Health Connect'te Şimdi eşitle'ye dokun. Arka planda bir saat kadar sürebilir.</li></ul></details>
+  <details class="and"><summary>Antrenmanımda mesafe, tempo ya da nabız görünmüyor.</summary><ul><li>Antrenman ayrıntıları Pro'da ve Health Connect'te antrenmana bağlı alışkanlıkta görünür.</li><li>Health Connect'te Tempo'ya mesafe, aktif kalori ve nabız okuma izni ver.</li><li>Health Connect'te saat ya da spor uygulamanın veri kaynakları listesinde olduğuna ve bu değerleri yazdığına bak. Yazılmayan değer gösterilmez.</li></ul></details>
+  <details><summary>Tempo neyi okur, neyi yazar?</summary><p>İzin verirsen antrenman (mesafe, aktif kalori ve nabızla), uyku, adım, su, protein, alınan kalori ve kiloyu okur. Yalnız girdiğin kiloyu yazar. Ayrıntılar <a class="ios" href="../privacy/#s4">gizlilik politikasında</a><a class="and" href="../privacy/#a2">gizlilik politikasında</a> (İngilizce).</p></details>
+  <h2><span class="ios">iCloud ve yeni cihaz</span><span class="and">Yedek ve yeni telefon</span></h2>
+  <details class="ios"><summary>iCloud senkronu nasıl çalışır?</summary><p>iCloud'a giriş yaptıysan ve Tempo için açıksa, alışkanlıkların ve işaretlemelerin kendi iCloud hesabın üzerinden iPhone ve iPad arasında eşitlenir. Kapatmak için Ayarlar uygulamasında adına, sonra iCloud'a dokun ve Tempo'yu kapat. Önce yedek al.</p></details>
+  <details class="ios"><summary>Yeni iPhone'a geçiyorum.</summary><ol><li>Alışkanlıklar ve işaretlemeler iCloud'la gelir. İstersen Ayarlar &rsaquo; Veri ve gizlilik &rsaquo; Yedek al'ı, yeni cihazda da Yedekten geri yükle'yi kullan.</li><li>Kilo, ölçü ve fotoğraflar iCloud'a gitmez. Eski cihazda Yedek al'ı (fotoğrafları da istiyorsan dahil et), yenisinde Yedekten geri yükle'yi kullan.</li></ol></details>
+  <details class="and"><summary>Yeni Android telefona geçiyorum.</summary><ol><li>Alışkanlıklar ve işaretlemeler, yeni telefonu kurarken Google yedeğinle gelir.</li><li>Kilo, ölçü ve fotoğraflar gelmez. Eski telefonda Ayarlar &rsaquo; Veri ve gizlilik &rsaquo; Yedek al'ı (fotoğrafları da istiyorsan dahil et), yenisinde Yedekten geri yükle'yi kullan.</li></ol></details>
+  <details><summary>iPhone ile Android arasında geçebilir miyim?</summary><p>Aralarında senkron yok. Bir cihazda Tempo'da yedek al, öbüründe Yedekten geri yükle ile aç.</p></details>
   <details><summary>Yedeğimin parolasını unuttum.</summary><p>Dosya parolasız açılamaz, biz de kurtaramayız. Eski cihazın duruyorsa yeni bir yedek al.</p></details>
   <h2>Tempo Pro</h2>
   <details><summary>Ücretsiz deneme var mı?</summary><p>Evet. Aylık ve yıllık planlar kişi başına bir kez 14 gün ücretsiz denemeyle başlar. Ömür boyu plan tek seferlik ödemedir, denemesi yoktur.</p></details>
-  <details><summary>Ödedim ama Pro açılmadı.</summary><p>Tempo'da Pro sayfasını açıp Satın alımları geri yükle'ye dokun. Ödeme yaptığın Apple Hesabı'nı kullan.</p></details>
-  <details><summary>Nasıl iptal ederim?</summary><p>Ayarlar uygulamasında adına, sonra Abonelikler'e ve Tempo'ya dokun. Dönem bitmeden en az 24 saat önce iptal et. Uygulamayı silmek aboneliği iptal etmez.</p></details>
-  <details><summary>Nasıl iade alırım?</summary><p>İadeleri Apple yapar: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+  <details><summary>Ödedim ama Pro açılmadı.</summary><p>Tempo'da Pro sayfasını açıp Satın alımları geri yükle'ye dokun. Ödeme yaptığın <span class="ios">Apple Hesabı'nı</span><span class="and">Google Hesabı'nı</span> kullan.</p></details>
+  <details><summary>Pro'yu bir platformda aldım. Öbüründe açılır mı?</summary><p>Hayır. Pro, iPhone ve Android'de ayrı satın alınır: Apple ve Google satın alımları birbirine aktarılmaz.</p></details>
+  <details class="ios"><summary>Nasıl iptal ederim?</summary><p>Ayarlar uygulamasında adına, sonra Abonelikler'e ve Tempo'ya dokun. Dönem bitmeden en az 24 saat önce iptal et. Uygulamayı silmek aboneliği iptal etmez.</p></details>
+  <details class="and"><summary>Nasıl iptal ederim?</summary><p>Google Play'de profil resmine, sonra Ödemeler ve abonelikler &rsaquo; Abonelikler &rsaquo; Tempo'ya dokun. Dönem bitmeden iptal et. Uygulamayı silmek aboneliği iptal etmez.</p></details>
+  <details><summary>Nasıl iade alırım?</summary><p class="ios">İadeleri Apple yapar: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><p class="and">İadeleri Google yapar: <a href="https://support.google.com/googleplay/answer/2479637">Google Play iadeleri</a>.</p></details>
   <details><summary>Pro bitince ne olur?</summary><p>Verilerin durur. Free'de 3 aktif alışkanlık olur; hangilerinin açık kalacağını sen seçersin, diğerleri salt okunur olur.</p></details>
-  <h2>Widget'lar ve Apple Watch</h2>
-  <details><summary>Nasıl widget eklerim?</summary><p>Ana ekrana basılı tut, Düzenle &rsaquo; Araç Takımı Ekle'ye dokun ve Tempo'yu ara. Kilit ekranı halkası ve Alışkanlık takvimi widget'ı ücretsiz, diğer widget'lar Pro'da.</p></details>
-  <details><summary>Tempo Apple Watch'ta çalışır mı?</summary><p>Evet, Pro ile, watchOS 11 ve sonrasında. Saatin bugünün listesini alması için iPhone'da Tempo'yu bir kez aç. Gün halkası komplikasyonu ücretsiz.</p></details>
+  <h2><span class="ios">Widget'lar ve Apple Watch</span><span class="and">Widget'lar</span></h2>
+  <details class="ios"><summary>Nasıl widget eklerim?</summary><p>Ana ekrana basılı tut, Düzenle &rsaquo; Araç Takımı Ekle'ye dokun ve Tempo'yu ara. Kilit ekranı halkası ve Alışkanlık takvimi widget'ı ücretsiz, diğer widget'lar Pro'da.</p></details>
+  <details class="and"><summary>Nasıl widget eklerim?</summary><p>Ana ekrana basılı tut, Widget'lar'a dokun ve Tempo'yu ara. Gün halkası ve Alışkanlık takvimi ücretsiz, diğer widget'lar Pro'da.</p></details>
+  <details class="ios"><summary>Tempo Apple Watch'ta çalışır mı?</summary><p>Evet, Pro ile, watchOS 11 ve sonrasında. Saatin bugünün listesini alması için iPhone'da Tempo'yu bir kez aç. Gün halkası komplikasyonu ücretsiz.</p></details>
   <h2>Gizlilik ve verilerin</h2>
-  <details><summary>Verilerim nerede?</summary><p>Cihazında ve Tempo ile iCloud kullanıyorsan kendi iCloud hesabında. Biz göremeyiz. <a href="../privacy/">Gizlilik politikası</a> (İngilizce).</p></details>
-  <details><summary>Her şeyi nasıl silerim?</summary><p>Ayarlar &rsaquo; Veri ve gizlilik &rsaquo; Tüm veriyi sil. iCloud açıksa oradaki kopya da silinir. Geri alınamaz; aboneliğini ve Apple Sağlık'ı etkilemez.</p></details>
-  <div class="box" style="margin-top:36px"><h2>Hâlâ yardıma mı ihtiyacın var?</h2><p>Cihazını ve iOS sürümünü, Tempo sürümünü ve ne olduğunu yaz. Ekran görüntüsü işe yarar; gizli kalmasını istediğin sağlık verisi ve fotoğrafları gönderme.</p><p><a href="mailto:support.tempo@icloud.com?subject=Tempo%20support">support.tempo@icloud.com</a></p></div>
+  <details><summary>Verilerim nerede?</summary><p>Cihazında ve <span class="ios">Tempo ile iCloud kullanıyorsan kendi iCloud hesabında</span><span class="and">yedekleme açıksa kendi Google yedeğinde</span>. Biz göremeyiz. <a href="../privacy/">Gizlilik politikası</a> (İngilizce).</p></details>
+  <details><summary>Her şeyi nasıl silerim?</summary><p>Ayarlar &rsaquo; Veri ve gizlilik &rsaquo; Tüm veriyi sil. <span class="ios">iCloud açıksa oradaki kopya da silinir.</span><span class="and">Google yedeğin, Android bir sonraki yedeği alınca güncellenir.</span> Geri alınamaz; aboneliğini ve <span class="ios">Apple Sağlık'ı</span><span class="and">Health Connect'i</span> etkilemez.</p></details>
+  <div class="box" style="margin-top:36px"><h2>Hâlâ yardıma mı ihtiyacın var?</h2><p>Cihazını ve <span class="ios">iOS</span><span class="and">Android</span> sürümünü, Tempo sürümünü ve ne olduğunu yaz. Ekran görüntüsü işe yarar; gizli kalmasını istediğin sağlık verisi ve fotoğrafları gönderme.</p><p><a href="mailto:support.tempo@icloud.com?subject=Tempo%20support">support.tempo@icloud.com</a></p></div>
 </div>
 </main>
-<footer class="foot">© 2026 Resul Çelik (Celix Apps) · <a href="../">Tempo</a> · <a href="../privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></footer>
+<footer class="foot">© 2026 Resul Çelik (Celix Apps) · <a href="../">Tempo</a> · <a href="../privacy/">Privacy Policy</a> · <a class="ios" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><a class="and" href="../terms/">Terms of Use</a></footer>
 <script>
 (function () {
   var b = document.querySelector('.lang');
@@ -106,6 +123,24 @@
   b.hidden = false;
   b.onclick = function () { show(document.documentElement.lang === 'tr' ? 'en' : 'tr'); };
   show(q.slice(0, 2).toLowerCase() === 'tr' ? 'tr' : 'en');
+})();
+// Platform: ?p=ios|android > son seçim > cihaz. Android'de "masaüstü sitesi" açıkken tarayıcı Linux der; dokunmatik Linux = Android.
+(function () {
+  var saved = null, ua = navigator.userAgent, buttons = document.querySelectorAll('.switch button');
+  try { saved = localStorage.getItem('tempo-platform'); } catch (e) {}
+  var android = /android/i.test(ua) || (/Linux/.test(ua) && navigator.maxTouchPoints > 0);
+  function set(p) {
+    document.body.classList.toggle('android', p === 'android');
+    buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.p === p)); });
+  }
+  buttons.forEach(function (x) {
+    x.addEventListener('click', function () {
+      set(x.dataset.p);
+      try { localStorage.setItem('tempo-platform', x.dataset.p); } catch (e) {}
+    });
+  });
+  var p = new URLSearchParams(location.search).get('p') || saved || (android ? 'android' : 'ios');
+  set(p === 'android' ? 'android' : 'ios');
 })();
 </script>
 </body>
