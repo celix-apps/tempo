@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempo</title>
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Tempo: Habit &amp; Workout Tracker">
+  <meta property="og:description" content="Your workouts, sleep, water and protein in one list.">
+  <meta property="og:image" content="https://celix-apps.github.io/tempo/img/icon-512.png">
+  <meta property="og:url" content="https://celix-apps.github.io/tempo/get/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../img/icon-192.png">
+  <link rel="apple-touch-icon" href="../img/icon-192.png">
+  <script>
+    // Paylaşım bağlantısı: iPhone ve iPad doğrudan App Store'a gider, öbür cihazlar düğmeleri görür.
+    const IOS = 'https://apps.apple.com/app/id6839292775';
+    // Android sürümü herkese açılınca true yapılır: düğme açılır, Android telefon doğrudan Google Play'e gider.
+    const PLAY_LIVE = false;
+    const from = (new URLSearchParams(location.search).get('m') || 'app').toLowerCase();
+    const PLAY = 'https://play.google.com/store/apps/details?id=com.celix.tempo&referrer='
+      + encodeURIComponent('utm_source=share&utm_medium=' + (/^[a-z0-9_]{1,30}$/.test(from) ? from : 'app'));
+    const iPad = /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent) || iPad) location.replace(IOS);
+    else if (PLAY_LIVE && /Android/.test(navigator.userAgent)) location.replace(PLAY);
+  </script>
+  <link rel="stylesheet" href="../home.css">
+  <style>
+    body { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+    main { width: 100%; max-width: 380px; padding: 32px 16px; }
+    main img { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto; }
+    h1 { font-size: 26px; line-height: 1.25; margin: 16px 0 6px; }
+    p { color: var(--muted); margin: 0 0 24px; }
+    .btn { display: flex; }
+    .soon { color: var(--muted); margin: 18px 0 0; font-size: 15px; }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../"><img src="../img/icon-192.png" alt="Tempo" width="96" height="96"></a>
+  <h1 id="name">Tempo: Habit &amp; Workout Tracker</h1>
+  <p id="sub">Streaks &amp; goals for athletes</p>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6839292775">Download on the App Store</a>
+  <p class="soon" id="play">Coming soon to Google Play</p>
+</main>
+<script src="../texts.js"></script>
+<script>
+const SOON = {
+  en: 'Coming soon to Google Play', tr: "Yakında Google Play'de", es: 'Muy pronto en Google Play', de: 'Bald bei Google Play',
+  fr: 'Bientôt sur Google Play', 'pt-BR': 'Em breve no Google Play', ja: 'Google Playで近日公開', ko: 'Google Play 출시 예정',
+  'zh-Hans': '即将登陆 Google Play', 'zh-Hant': '即將在 Google Play 推出', nl: 'Binnenkort op Google Play', pl: 'Wkrótce w Google Play',
+  it: 'Presto su Google Play', ru: 'Скоро в Google Play', sv: 'Kommer snart till Google Play', da: 'Kommer snart på Google Play',
+  nb: 'Kommer snart til Google Play', fi: 'Tulossa pian Google Playhin', uk: 'Незабаром у Google Play', cs: 'Brzy na Google Play',
+  id: 'Segera hadir di Google Play', th: 'เร็วๆ นี้บน Google Play', vi: 'Sắp có trên Google Play', hi: 'जल्द ही Google Play पर'
+};
+function pick() {
+  for (const code of navigator.languages || [navigator.language || 'en']) {
+    const low = code.toLowerCase();
+    if (low.startsWith('zh')) return /hant|tw|hk|mo/.test(low) ? 'zh-Hant' : 'zh-Hans';
+    if (low.startsWith('pt')) return 'pt-BR';
+    const base = low.split('-')[0] === 'no' ? 'nb' : low.split('-')[0];
+    if (TEXTS[base]) return base;
+  }
+  return 'en';
+}
+const lang = pick(), $ = id => document.getElementById(id);
+document.documentElement.lang = lang;
+document.title = $('name').textContent = TEXTS[lang].name;
+$('sub').textContent = TEXTS[lang].subtitle;
+$('ios').textContent = TEXTS[lang].download;
+$('play').textContent = SOON[lang];
+if (PLAY_LIVE) {
+  const link = document.createElement('a');
+  link.className = 'btn';
+  link.href = PLAY;
+  link.textContent = 'Google Play';
+  $('play').replaceChildren(link);
+}
+</script>
+</body>
+</html>

@@ -5,13 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tempo: Habit &amp; Workout Tracker</title>
   <meta name="description" content="Your workouts, sleep, water and protein in one list. For iPhone, iPad and Apple Watch.">
-  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://celix-apps.github.io/tempo/">
+  <meta name="apple-itunes-app" content="app-id=6839292775">
   <meta name="theme-color" content="#FFFDFA" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Tempo: Habit &amp; Workout Tracker">
   <meta property="og:description" content="Your workouts, sleep, water and protein in one list.">
   <meta property="og:image" content="https://celix-apps.github.io/tempo/img/icon-512.png">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://celix-apps.github.io/tempo/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Tempo: Habit & Workout Tracker","operatingSystem":"iOS 18, iPadOS 18, watchOS 11","applicationCategory":"HealthApplication","description":"Your workouts, sleep, water and protein in one list. For iPhone, iPad and Apple Watch.","url":"https://celix-apps.github.io/tempo/","installUrl":"https://apps.apple.com/app/id6839292775","image":"https://celix-apps.github.io/tempo/img/icon-512.png","author":{"@type":"Person","name":"Resul Celik"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
   <link rel="icon" href="img/icon-192.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
   <link rel="stylesheet" href="home.css">
@@ -131,8 +136,8 @@
 
 <script src="texts.js"></script>
 <script>
-// Uygulama App Store'da yayınlanınca true yapılır ("Yakında" yazısı indirme düğmesine döner) ve üstteki noindex satırı silinir.
-const LIVE = false;
+// Uygulama 2026-12-31'de yayınlandı. false olursa indirme düğmesi "Yakında" yazısına döner.
+const LIVE = true;
 const STORE = 'https://apps.apple.com/app/id6839292775';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
